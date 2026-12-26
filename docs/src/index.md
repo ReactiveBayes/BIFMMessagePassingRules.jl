@@ -29,12 +29,10 @@ BIFMMessagePassingRules
 
 ## Credits
 
-`BIFM` and `BIFMHelper` were implemented by Martin de Quincey
-([@Martindeq98](https://github.com/Martindeq98)) and integrated into ReactiveMP by Bart van Erp
-([@bartvanerp](https://github.com/bartvanerp)) in
+`BIFM` and `BIFMHelper` are Martin de Quincey's ([@Martindeq98](https://github.com/Martindeq98)),
+first implemented in ReactiveMP in
 [ReactiveMP.jl#35](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/35). The smoother is the BIFM
-of [1], a backward recursion with a time-reversed information filter and a forward recursion with
-marginals, with the rule towards the input following [2].
+of [1], with the rule towards the input following [2].
 
 1. H.-A. Loeliger, L. Bruderer, H. Malmberg, F. Wadehn and N. Zalmai, "On sparsity by NUV-EM,
    Gaussian message passing, and Kalman smoothing," Information Theory and Applications Workshop

@@ -9,7 +9,7 @@ All notable changes to BIFMMessagePassingRules.jl are documented here. The forma
 ### Added
 
 - A credits section in the README and the documentation: the nodes are Martin de Quincey's,
-  integrated into ReactiveMP by Bart van Erp, with the papers of the smoother.
+  with the papers of the smoother.
 
 ## [1.0.0] - 2026-10-12
 
